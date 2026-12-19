@@ -812,7 +812,7 @@ schreiben. So zumindest die Idee.&lt;/p&gt;
 &lt;li&gt;Da der Regler allerdings keine Bremsfunktion hat und nur mit bis zu 4s Lipos betrieben werden kann wird er durch einen &lt;a href=&#34;http://www.hobbywing.com/product.asp?bigclassid=13&amp;amp;subclassid=44&#34;&gt;Hobbywing&lt;/a&gt; Xerun 150A ersetzt. Link zu &lt;a href=&#34;http://www.rcmaster.net/de-xerun-150a-sd-esc-1-8-150a-sensorot-p229929.htm?source=ProductListAds&amp;amp;id=56128534817&amp;amp;currency=eur&amp;amp;country=DE&amp;amp;gclid=CPKyjo7JjcACFQcHwwodyzMA0g&#34;&gt;RC Master&lt;/a&gt;.&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;http://hobbyking.com/hobbyking/store/__9515__Turnigy_5000mAh_3S_30C_Lipo_Pack.html&#34;&gt;Akku&lt;/a&gt;: 2x Turnigy 5000mAh 3S 30C Lipo Pack.&lt;/li&gt;
 &lt;li&gt;Wird wenn das Board komplett fertig ist eventuell noch durch 6s Lipos ersetzt.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;http://arduino.cc/en/pmwiki.php?n=Main/ArduinoBoardUno&#34;&gt;Arduino Uno&lt;/a&gt;: Zur Regelung des ESC so wie ein USB Bluetooth Shield aus der Bucht und ein &lt;a href=&#34;http://www.amazon.de/s/ref=nb_sb_ss_i_0_11?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&amp;amp;url=search-alias%3Daps&amp;amp;field-keywords=bluetooth+dongle&amp;amp;sprefix=bluetooth+d%2Caps%2C148&amp;amp;rh=i%3Aaps%2Ck%3Abluetooth+dongle&#34;&gt;Bluetooth Dongle&lt;/a&gt; von Amazon hier habe ich gleich drei verschiedene gekauft, da manche Dongle die Arbeit verweigern.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;http://arduino.cc/en/pmwiki.php?n=Main/ArduinoBoardUno&#34;&gt;Arduino Uno&lt;/a&gt;: Zur Regelung des ESC so wie ein USB Bluetooth Shield aus der Bucht und ein &lt;a href=&#34;http://www.amazon.de/s/ref=nb_sb_ss_i_0_11?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&amp;amp;url=search-alias%3Daps&amp;amp;field-keywords=bluetooth&amp;#43;dongle&amp;amp;sprefix=bluetooth&amp;#43;d%2Caps%2C148&amp;amp;rh=i%3Aaps%2Ck%3Abluetooth&amp;#43;dongle&#34;&gt;Bluetooth Dongle&lt;/a&gt; von Amazon hier habe ich gleich drei verschiedene gekauft, da manche Dongle die Arbeit verweigern.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h1 id=&#34;fernbedienung-regelung-des-motors&#34;&gt;Fernbedienung Regelung des Motors&lt;/h1&gt;
 &lt;ul&gt;
@@ -1035,8 +1035,8 @@ Der andere Anschluss jedes Pixels ist mit 2 Dioden auf je eine Leiterbahn verbun
 
 &lt;h1 id=&#34;datenblätter&#34;&gt;Datenblätter&lt;/h1&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;flip.pdf&#34;&gt;flip.pdf&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;fp2800-datasheet.pdf&#34;&gt;FP2800 Datasheet&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://reaktor23.org/projects/flipdot/flip.pdf&#34;&gt;flip.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://reaktor23.org/projects/flipdot/fp2800-datasheet.pdf&#34;&gt;FP2800 Datasheet&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 </description>
     </item>
@@ -1097,7 +1097,7 @@ Die mechanischen Teile werden für den &lt;a href=&#34;https://reaktor23.org/pro
 &lt;li&gt;&lt;a href=&#34;g46f4000_de.pdf&#34;&gt;Handbuch zum Münzprüfer&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;tubenvarianten_g46.pdf&#34;&gt;Verfügbare Tubenvarianten des Münzprüfers&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;mdb_version_4-2.pdf&#34;&gt;Spezifikation zum MDB Protokoll&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;matedealer13.12.2011.rar&#34;&gt;Ein Log der Kommunikation vom 13.12.2011&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://reaktor23.org/projects/matedealer/matedealer13.12.2011.rar&#34;&gt;Ein Log der Kommunikation vom 13.12.2011&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;verschiedenste-dokumente-zu-sanden-vendo-geräten&#34;&gt;Verschiedenste Dokumente zu Sanden Vendo Geräten&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;http://109.170.209.5:591/Part%20Manuals/Vendo/&#34;&gt;Ein ?FTP? mit PDF&amp;rsquo;s&lt;/a&gt;&lt;/p&gt;
@@ -1387,7 +1387,7 @@ Wir sind schon im Besitz von 2 Card Readern vom Typ OmniKey CardMan&lt;/p&gt;
 &lt;/ul&gt;
 &lt;h1 id=&#34;files&#34;&gt;Files&lt;/h1&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;openvendingshield.zip&#34;&gt;Eagle design files of the prototype board&lt;/a&gt;. Note that for some reason the cooler part is not working yet.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://reaktor23.org/projects/matedealer2/openvendingshield.zip&#34;&gt;Eagle design files of the prototype board&lt;/a&gt;. Note that for some reason the cooler part is not working yet.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h1 id=&#34;impressions&#34;&gt;Impressions&lt;/h1&gt;
 &lt;p&gt;The prototype of the custom VMC stacked on top of the Arduino Mega 2560&lt;br&gt;
@@ -1654,7 +1654,7 @@ Die Bohrmaschine ist auf einem Stück Führungsschiene montiert, und wird von ei
 &lt;/ul&gt;
 &lt;h2 id=&#34;spanien&#34;&gt;Spanien&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;http://www.csn.es/index.php?option=com_maps&amp;amp;view=mappoints&amp;amp;Itemid=32&amp;amp;lang=en&#34;&gt;http://www.csn.es/index.php?option=com_maps&amp;amp;view=mappoints&amp;amp;Itemid=32&amp;amp;lang=en&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;http://www.csn.es/index.php?option=com_maps&amp;amp;view=mappoints&amp;amp;Itemid=32&amp;amp;lang=en&#34;&gt;http://www.csn.es/index.php?option=com_maps&amp;view=mappoints&amp;Itemid=32&amp;lang=en&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;slowenien&#34;&gt;Slowenien&lt;/h2&gt;
 &lt;ul&gt;
@@ -2009,7 +2009,7 @@ der Mailingliste damit ihr nicht vor verschlossener Türe steht!&lt;/s&gt;
 werdet vor verschlossener Tür stehen.&lt;/i&gt;&lt;/p&gt;
 &lt;h2 id=&#34;kontakt&#34;&gt;Kontakt&lt;/h2&gt;
 &lt;p&gt;E-Mail: hello (ät) reaktor23 (Punkt) org&lt;/p&gt;
-&lt;p&gt;Matrix Chat: &lt;a href=&#34;https://matrix.to/#/#reaktor23:reaktor23.org&#34;&gt;#reaktor23:reaktor23.org&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Matrix Chat: &lt;a href=&#34;https://matrix.to/#/%23reaktor23:reaktor23.org&#34;&gt;#reaktor23:reaktor23.org&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Jitsi Meet: &lt;a href=&#34;https://meet.reaktor23.org/chat&#34;&gt;https://meet.reaktor23.org/chat&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id=&#34;ort&#34;&gt;Ort&lt;/h2&gt;
 &lt;p&gt;Die Adresse &lt;s&gt;lautet&lt;/s&gt; &lt;i&gt;war&lt;/i&gt;:&lt;/p&gt;
